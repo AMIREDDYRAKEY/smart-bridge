@@ -1,0 +1,7 @@
+node_modules/
+server/db_*.json
+server/.env
+dist/
+build/
+.DS_Store
+.git/index.lock
